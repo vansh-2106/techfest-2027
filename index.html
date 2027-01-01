@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2027 - College Event</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header & Menu -->
+  <header>
+    <h1>TechFest 2027</h1>
+    <p>Annual Coding Club Event &bull; Saturday, March 20, 2027</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#register">Register</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="box">
+    <h2>About the Event</h2>
+    <p>
+      Welcome to <strong>TechFest 2027</strong>, organized by our College Coding Club.
+      It is a fun one-day event for beginners and students who want to learn HTML, CSS,
+      and basic coding together.
+    </p>
+    <p><strong>Time:</strong> 9:30 AM to 5:00 PM</p>
+    <p><strong>Venue:</strong> Main Auditorium &amp; Computer Lab 1</p>
+    <p><strong>Entry Fee:</strong> Free for all students</p>
+    <a href="#register" class="btn">Register Now</a>
+  </section>
+
+  <!-- Event Highlights -->
+  <section id="events" class="box">
+    <h2>Event Highlights</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>Create a simple webpage using HTML and CSS in 2 hours.</p>
+      </div>
+      <div class="card">
+        <h3>Coding Quiz</h3>
+        <p>Answer easy tech and logic questions to win prizes.</p>
+      </div>
+      <div class="card">
+        <h3>Workshop</h3>
+        <p>Learn beginner tips from seniors and faculty members.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Table -->
+  <section id="schedule" class="box">
+    <h2>Event Schedule</h2>
+    <table>
+      <tr>
+        <th>Time</th>
+        <th>Activity</th>
+        <th>Place</th>
+      </tr>
+      <tr>
+        <td>9:30 AM</td>
+        <td>Check-in &amp; Welcome</td>
+        <td>Auditorium Lobby</td>
+      </tr>
+      <tr>
+        <td>10:00 AM</td>
+        <td>HTML &amp; CSS Workshop</td>
+        <td>Computer Lab 1</td>
+      </tr>
+      <tr>
+        <td>12:30 PM</td>
+        <td>Lunch Break</td>
+        <td>College Canteen</td>
+      </tr>
+      <tr>
+        <td>1:30 PM</td>
+        <td>Web Design Contest</td>
+        <td>Computer Lab 1</td>
+      </tr>
+      <tr>
+        <td>3:30 PM</td>
+        <td>Coding Quiz</td>
+        <td>Main Auditorium</td>
+      </tr>
+      <tr>
+        <td>4:30 PM</td>
+        <td>Prize Distribution</td>
+        <td>Main Auditorium</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="register" class="box">
+    <h2>Register Here</h2>
+    <form action="thank-you.html" method="get">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="semester">Semester:</label>
+      <select id="semester" name="semester" required>
+        <option value="">-- Select Semester --</option>
+        <option value="1">1st Semester</option>
+        <option value="2">2nd Semester</option>
+        <option value="3">3rd Semester</option>
+        <option value="4">4th Semester</option>
+      </select>
+
+      <label for="message">Message (Optional):</label>
+      <textarea id="message" name="message" rows="3" placeholder="Any question or team name"></textarea>
+
+      <button type="submit" class="btn">Submit Registration</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Contact: codingclub@college.edu</p>
+    <p>&copy; 2027 College Coding Club</p>
+  </footer>
+
+</body>
+</html>
